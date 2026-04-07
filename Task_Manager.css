@@ -910,3 +910,115 @@ main {
   background: radial-gradient(ellipse at center, rgba(139, 0, 255, 0.15) 0%, transparent 70%);
   animation: complete-flash 0.6s ease-out forwards;
 }
+
+/* ─── RESPONSIVE / MOBILE ────────────────────────────────────────────────── */
+
+/* Tablet */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px 20px;
+  }
+
+  .header-right {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .mode-switcher {
+    width: 100%;
+    justify-content: space-between;
+    overflow-x: auto;
+  }
+
+  .mode-btn {
+    font-size: 11px;
+    padding: 6px 10px;
+  }
+
+  .add-project-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  .dash-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .global-stats {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .dash-title {
+    font-size: 36px;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .detail-title {
+    font-size: 30px;
+  }
+}
+
+/* Phone */
+@media (max-width: 480px) {
+  .dash-title {
+    font-size: 28px;
+  }
+
+  .stat-num {
+    font-size: 26px;
+  }
+
+  .task-row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .task-category-tag {
+    display: none;
+  }
+
+  .add-task-row {
+    flex-direction: column;
+  }
+
+  .add-task-input,
+  .category-select,
+  .add-task-btn {
+    width: 100%;
+  }
+
+  .modal-box {
+    padding: 24px 18px;
+  }
+
+  .modal-actions {
+    flex-direction: column;
+  }
+
+  .cancel-btn,
+  .confirm-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
